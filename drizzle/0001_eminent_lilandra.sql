@@ -1,0 +1,1 @@
+ALTER TABLE "liar_votes" ADD CONSTRAINT "liar_vote_statement_same_question_fk" FOREIGN KEY ("question_id","statement_id") REFERENCES "public"."liar_statements"("question_id","id") ON DELETE no action ON UPDATE no action;

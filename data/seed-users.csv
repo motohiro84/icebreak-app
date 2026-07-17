@@ -1,0 +1,5 @@
+display_name,role,is_active
+管理者,admin,true
+山田花子,operator,true
+佐藤太郎,member,true
+鈴木一郎,member,true
